@@ -1,0 +1,8 @@
+# Secure local configuration
+env.js
+.env
+
+# Dependencies / Logs
+node_modules/
+npm-debug.log
+.DS_Store

@@ -1,0 +1,1142 @@
+[
+  {
+    "id": "RA-JAI",
+    "name": "Jaipur",
+    "state": "Rajasthan",
+    "population": 7500000,
+    "beneficiaries": 1604570,
+    "stockTonnes": 3068,
+    "capacityTonnes": 24066,
+    "lastMonthConsumption": 8211,
+    "season": "Monsoon Approaching",
+    "rainfall": "10% below normal",
+    "migrationStatus": "Moderate outward migration",
+    "coordinates": {
+      "lat": 26.9124,
+      "lng": 75.7873
+    },
+    "shopCount": 1498,
+    "lastAuditDate": "2024-01-19"
+  },
+  {
+    "id": "RA-JOD",
+    "name": "Jodhpur",
+    "state": "Rajasthan",
+    "population": 4000000,
+    "beneficiaries": 768768,
+    "stockTonnes": 1404,
+    "capacityTonnes": 11529,
+    "lastMonthConsumption": 3926,
+    "season": "Monsoon Approaching",
+    "rainfall": "10% below normal",
+    "migrationStatus": "Low migration",
+    "coordinates": {
+      "lat": 26.2389,
+      "lng": 73.0243
+    },
+    "shopCount": 711,
+    "lastAuditDate": "2024-04-08"
+  },
+  {
+    "id": "RA-UDA",
+    "name": "Udaipur",
+    "state": "Rajasthan",
+    "population": 3300000,
+    "beneficiaries": 643238,
+    "stockTonnes": 3411,
+    "capacityTonnes": 9648,
+    "lastMonthConsumption": 3164,
+    "season": "Monsoon Approaching",
+    "rainfall": "Excess rainfall",
+    "migrationStatus": "Moderate outward migration",
+    "coordinates": {
+      "lat": 24.5854,
+      "lng": 73.7125
+    },
+    "shopCount": 746,
+    "lastAuditDate": "2024-03-04"
+  },
+  {
+    "id": "RA-KOT",
+    "name": "Kota",
+    "state": "Rajasthan",
+    "population": 2100000,
+    "beneficiaries": 334476,
+    "stockTonnes": 926,
+    "capacityTonnes": 5016,
+    "lastMonthConsumption": 1710,
+    "season": "Monsoon Approaching",
+    "rainfall": "Normal",
+    "migrationStatus": "High outward migration",
+    "coordinates": {
+      "lat": 25.2138,
+      "lng": 75.8648
+    },
+    "shopCount": 329,
+    "lastAuditDate": "2024-04-03"
+  },
+  {
+    "id": "RA-BIK",
+    "name": "Bikaner",
+    "state": "Rajasthan",
+    "population": 2500000,
+    "beneficiaries": 513010,
+    "stockTonnes": 5933,
+    "capacityTonnes": 8899,
+    "lastMonthConsumption": 2617,
+    "season": "Monsoon Approaching",
+    "rainfall": "10% below normal",
+    "migrationStatus": "High outward migration",
+    "coordinates": {
+      "lat": 28.0229,
+      "lng": 73.3119
+    },
+    "shopCount": 626,
+    "lastAuditDate": "2024-02-25"
+  },
+  {
+    "id": "RA-AJM",
+    "name": "Ajmer",
+    "state": "Rajasthan",
+    "population": 2700000,
+    "beneficiaries": 483134,
+    "stockTonnes": 893,
+    "capacityTonnes": 7245,
+    "lastMonthConsumption": 2361,
+    "season": "Monsoon Approaching",
+    "rainfall": "Excess rainfall",
+    "migrationStatus": "Low migration",
+    "coordinates": {
+      "lat": 26.4499,
+      "lng": 74.6399
+    },
+    "shopCount": 458,
+    "lastAuditDate": "2024-03-06"
+  },
+  {
+    "id": "RA-ALW",
+    "name": "Alwar",
+    "state": "Rajasthan",
+    "population": 3800000,
+    "beneficiaries": 710668,
+    "stockTonnes": 3126,
+    "capacityTonnes": 10659,
+    "lastMonthConsumption": 3565,
+    "season": "Monsoon Approaching",
+    "rainfall": "10% below normal",
+    "migrationStatus": "Low migration",
+    "coordinates": {
+      "lat": 27.553,
+      "lng": 76.6346
+    },
+    "shopCount": 791,
+    "lastAuditDate": "2024-04-13"
+  },
+  {
+    "id": "RA-BHI",
+    "name": "Bhilwara",
+    "state": "Rajasthan",
+    "population": 2500000,
+    "beneficiaries": 442486,
+    "stockTonnes": 5394,
+    "capacityTonnes": 8091,
+    "lastMonthConsumption": 2287,
+    "season": "Monsoon Approaching",
+    "rainfall": "25% below normal",
+    "migrationStatus": "Moderate outward migration",
+    "coordinates": {
+      "lat": 25.3475,
+      "lng": 74.6408
+    },
+    "shopCount": 398,
+    "lastAuditDate": "2024-02-27"
+  },
+  {
+    "id": "RA-BAR",
+    "name": "Barmer",
+    "state": "Rajasthan",
+    "population": 2800000,
+    "beneficiaries": 428988,
+    "stockTonnes": 1887,
+    "capacityTonnes": 6432,
+    "lastMonthConsumption": 2082,
+    "season": "Monsoon Approaching",
+    "rainfall": "25% below normal",
+    "migrationStatus": "Moderate outward migration",
+    "coordinates": {
+      "lat": 25.745,
+      "lng": 71.3967
+    },
+    "shopCount": 429,
+    "lastAuditDate": "2024-04-05"
+  },
+  {
+    "id": "RA-JAI",
+    "name": "Jaisalmer",
+    "state": "Rajasthan",
+    "population": 700000,
+    "beneficiaries": 123541,
+    "stockTonnes": 597,
+    "capacityTonnes": 1851,
+    "lastMonthConsumption": 641,
+    "season": "Monsoon Approaching",
+    "rainfall": "Excess rainfall",
+    "migrationStatus": "High outward migration",
+    "coordinates": {
+      "lat": 26.9157,
+      "lng": 70.9083
+    },
+    "shopCount": 128,
+    "lastAuditDate": "2024-02-05"
+  },
+  {
+    "id": "UT-LUC",
+    "name": "Lucknow",
+    "state": "Uttar Pradesh",
+    "population": 5000000,
+    "beneficiaries": 1004763,
+    "stockTonnes": 1577,
+    "capacityTonnes": 15069,
+    "lastMonthConsumption": 5087,
+    "season": "Monsoon Approaching",
+    "rainfall": "10% below normal",
+    "migrationStatus": "Low migration",
+    "coordinates": {
+      "lat": 26.8467,
+      "lng": 80.9462
+    },
+    "shopCount": 899,
+    "lastAuditDate": "2024-04-20"
+  },
+  {
+    "id": "UT-KAN",
+    "name": "Kanpur",
+    "state": "Uttar Pradesh",
+    "population": 4800000,
+    "beneficiaries": 750493,
+    "stockTonnes": 11229,
+    "capacityTonnes": 16843,
+    "lastMonthConsumption": 3819,
+    "season": "Monsoon Approaching",
+    "rainfall": "Normal",
+    "migrationStatus": "High outward migration",
+    "coordinates": {
+      "lat": 26.4499,
+      "lng": 80.3319
+    },
+    "shopCount": 887,
+    "lastAuditDate": "2024-03-25"
+  },
+  {
+    "id": "UT-AGR",
+    "name": "Agra",
+    "state": "Uttar Pradesh",
+    "population": 4600000,
+    "beneficiaries": 984842,
+    "stockTonnes": 2119,
+    "capacityTonnes": 14772,
+    "lastMonthConsumption": 5147,
+    "season": "Monsoon Approaching",
+    "rainfall": "Normal",
+    "migrationStatus": "Stable resident population",
+    "coordinates": {
+      "lat": 27.1767,
+      "lng": 78.0081
+    },
+    "shopCount": 856,
+    "lastAuditDate": "2024-03-17"
+  },
+  {
+    "id": "UT-VAR",
+    "name": "Varanasi",
+    "state": "Uttar Pradesh",
+    "population": 3900000,
+    "beneficiaries": 882165,
+    "stockTonnes": 6136,
+    "capacityTonnes": 13230,
+    "lastMonthConsumption": 4256,
+    "season": "Monsoon Approaching",
+    "rainfall": "10% below normal",
+    "migrationStatus": "High outward migration",
+    "coordinates": {
+      "lat": 25.3176,
+      "lng": 82.9739
+    },
+    "shopCount": 798,
+    "lastAuditDate": "2024-01-20"
+  },
+  {
+    "id": "UT-PRA",
+    "name": "Prayagraj",
+    "state": "Uttar Pradesh",
+    "population": 6200000,
+    "beneficiaries": 1130976,
+    "stockTonnes": 3272,
+    "capacityTonnes": 16962,
+    "lastMonthConsumption": 5404,
+    "season": "Monsoon Approaching",
+    "rainfall": "10% below normal",
+    "migrationStatus": "High outward migration",
+    "coordinates": {
+      "lat": 25.4358,
+      "lng": 81.8463
+    },
+    "shopCount": 982,
+    "lastAuditDate": "2024-01-03"
+  },
+  {
+    "id": "UT-MEE",
+    "name": "Meerut",
+    "state": "Uttar Pradesh",
+    "population": 3600000,
+    "beneficiaries": 803486,
+    "stockTonnes": 11891,
+    "capacityTonnes": 17836,
+    "lastMonthConsumption": 4081,
+    "season": "Monsoon Approaching",
+    "rainfall": "10% below normal",
+    "migrationStatus": "Moderate outward migration",
+    "coordinates": {
+      "lat": 28.9845,
+      "lng": 77.7064
+    },
+    "shopCount": 681,
+    "lastAuditDate": "2024-02-09"
+  },
+  {
+    "id": "UT-GOR",
+    "name": "Gorakhpur",
+    "state": "Uttar Pradesh",
+    "population": 4600000,
+    "beneficiaries": 932729,
+    "stockTonnes": 13689,
+    "capacityTonnes": 20533,
+    "lastMonthConsumption": 4615,
+    "season": "Monsoon Approaching",
+    "rainfall": "25% below normal",
+    "migrationStatus": "Moderate outward migration",
+    "coordinates": {
+      "lat": 26.7606,
+      "lng": 83.3732
+    },
+    "shopCount": 872,
+    "lastAuditDate": "2024-03-15"
+  },
+  {
+    "id": "UT-BAR",
+    "name": "Bareilly",
+    "state": "Uttar Pradesh",
+    "population": 4600000,
+    "beneficiaries": 1103822,
+    "stockTonnes": 9085,
+    "capacityTonnes": 16557,
+    "lastMonthConsumption": 5254,
+    "season": "Monsoon Approaching",
+    "rainfall": "25% below normal",
+    "migrationStatus": "Low migration",
+    "coordinates": {
+      "lat": 28.367,
+      "lng": 79.4304
+    },
+    "shopCount": 1080,
+    "lastAuditDate": "2024-02-01"
+  },
+  {
+    "id": "UT-ALI",
+    "name": "Aligarh",
+    "state": "Uttar Pradesh",
+    "population": 3800000,
+    "beneficiaries": 596977,
+    "stockTonnes": 4810,
+    "capacityTonnes": 8952,
+    "lastMonthConsumption": 2855,
+    "season": "Monsoon Approaching",
+    "rainfall": "25% below normal",
+    "migrationStatus": "Low migration",
+    "coordinates": {
+      "lat": 27.8974,
+      "lng": 78.088
+    },
+    "shopCount": 666,
+    "lastAuditDate": "2024-04-07"
+  },
+  {
+    "id": "UT-MOR",
+    "name": "Moradabad",
+    "state": "Uttar Pradesh",
+    "population": 4900000,
+    "beneficiaries": 999224,
+    "stockTonnes": 13930,
+    "capacityTonnes": 20895,
+    "lastMonthConsumption": 5138,
+    "season": "Monsoon Approaching",
+    "rainfall": "10% below normal",
+    "migrationStatus": "Stable resident population",
+    "coordinates": {
+      "lat": 28.8386,
+      "lng": 78.7733
+    },
+    "shopCount": 889,
+    "lastAuditDate": "2024-02-04"
+  },
+  {
+    "id": "BI-PAT",
+    "name": "Patna",
+    "state": "Bihar",
+    "population": 6200000,
+    "beneficiaries": 990097,
+    "stockTonnes": 9714,
+    "capacityTonnes": 14850,
+    "lastMonthConsumption": 5035,
+    "season": "Monsoon Approaching",
+    "rainfall": "Normal",
+    "migrationStatus": "Stable resident population",
+    "coordinates": {
+      "lat": 25.5941,
+      "lng": 85.1376
+    },
+    "shopCount": 829,
+    "lastAuditDate": "2024-01-02"
+  },
+  {
+    "id": "BI-GAY",
+    "name": "Gaya",
+    "state": "Bihar",
+    "population": 4600000,
+    "beneficiaries": 875205,
+    "stockTonnes": 4632,
+    "capacityTonnes": 13128,
+    "lastMonthConsumption": 4240,
+    "season": "Monsoon Approaching",
+    "rainfall": "10% below normal",
+    "migrationStatus": "Moderate outward migration",
+    "coordinates": {
+      "lat": 24.7914,
+      "lng": 85.0002
+    },
+    "shopCount": 893,
+    "lastAuditDate": "2024-04-06"
+  },
+  {
+    "id": "BI-BHA",
+    "name": "Bhagalpur",
+    "state": "Bihar",
+    "population": 3200000,
+    "beneficiaries": 569134,
+    "stockTonnes": 3064,
+    "capacityTonnes": 8535,
+    "lastMonthConsumption": 2717,
+    "season": "Monsoon Approaching",
+    "rainfall": "Normal",
+    "migrationStatus": "Stable resident population",
+    "coordinates": {
+      "lat": 25.2425,
+      "lng": 86.9842
+    },
+    "shopCount": 474,
+    "lastAuditDate": "2024-01-03"
+  },
+  {
+    "id": "BI-MUZ",
+    "name": "Muzaffarpur",
+    "state": "Bihar",
+    "population": 5000000,
+    "beneficiaries": 1213183,
+    "stockTonnes": 9093,
+    "capacityTonnes": 18195,
+    "lastMonthConsumption": 5891,
+    "season": "Monsoon Approaching",
+    "rainfall": "Excess rainfall",
+    "migrationStatus": "Stable resident population",
+    "coordinates": {
+      "lat": 26.1209,
+      "lng": 85.3647
+    },
+    "shopCount": 1263,
+    "lastAuditDate": "2024-01-06"
+  },
+  {
+    "id": "BI-PUR",
+    "name": "Purnia",
+    "state": "Bihar",
+    "population": 3400000,
+    "beneficiaries": 638850,
+    "stockTonnes": 5357,
+    "capacityTonnes": 9582,
+    "lastMonthConsumption": 3169,
+    "season": "Monsoon Approaching",
+    "rainfall": "25% below normal",
+    "migrationStatus": "Stable resident population",
+    "coordinates": {
+      "lat": 25.7771,
+      "lng": 87.4753
+    },
+    "shopCount": 540,
+    "lastAuditDate": "2024-04-05"
+  },
+  {
+    "id": "BI-DAR",
+    "name": "Darbhanga",
+    "state": "Bihar",
+    "population": 4100000,
+    "beneficiaries": 692858,
+    "stockTonnes": 2831,
+    "capacityTonnes": 10392,
+    "lastMonthConsumption": 3310,
+    "season": "Monsoon Approaching",
+    "rainfall": "25% below normal",
+    "migrationStatus": "Low migration",
+    "coordinates": {
+      "lat": 26.1542,
+      "lng": 85.8918
+    },
+    "shopCount": 670,
+    "lastAuditDate": "2024-02-02"
+  },
+  {
+    "id": "BI-ARR",
+    "name": "Arrah",
+    "state": "Bihar",
+    "population": 2900000,
+    "beneficiaries": 713625,
+    "stockTonnes": 1269,
+    "capacityTonnes": 10704,
+    "lastMonthConsumption": 3533,
+    "season": "Monsoon Approaching",
+    "rainfall": "10% below normal",
+    "migrationStatus": "Low migration",
+    "coordinates": {
+      "lat": 25.556,
+      "lng": 84.6603
+    },
+    "shopCount": 606,
+    "lastAuditDate": "2024-02-19"
+  },
+  {
+    "id": "BI-BEG",
+    "name": "Begusarai",
+    "state": "Bihar",
+    "population": 3100000,
+    "beneficiaries": 649300,
+    "stockTonnes": 6344,
+    "capacityTonnes": 9738,
+    "lastMonthConsumption": 3150,
+    "season": "Monsoon Approaching",
+    "rainfall": "25% below normal",
+    "migrationStatus": "High outward migration",
+    "coordinates": {
+      "lat": 25.4167,
+      "lng": 86.1333
+    },
+    "shopCount": 597,
+    "lastAuditDate": "2024-02-09"
+  },
+  {
+    "id": "BI-KAT",
+    "name": "Katihar",
+    "state": "Bihar",
+    "population": 3200000,
+    "beneficiaries": 606651,
+    "stockTonnes": 5277,
+    "capacityTonnes": 9099,
+    "lastMonthConsumption": 2884,
+    "season": "Monsoon Approaching",
+    "rainfall": "Normal",
+    "migrationStatus": "High outward migration",
+    "coordinates": {
+      "lat": 25.5366,
+      "lng": 87.575
+    },
+    "shopCount": 578,
+    "lastAuditDate": "2024-01-03"
+  },
+  {
+    "id": "BI-MUN",
+    "name": "Munger",
+    "state": "Bihar",
+    "population": 1400000,
+    "beneficiaries": 285268,
+    "stockTonnes": 2051,
+    "capacityTonnes": 4278,
+    "lastMonthConsumption": 1480,
+    "season": "Monsoon Approaching",
+    "rainfall": "Normal",
+    "migrationStatus": "High outward migration",
+    "coordinates": {
+      "lat": 25.3757,
+      "lng": 86.4744
+    },
+    "shopCount": 300,
+    "lastAuditDate": "2024-02-15"
+  },
+  {
+    "id": "MA-MUM",
+    "name": "Mumbai",
+    "state": "Maharashtra",
+    "population": 21000000,
+    "beneficiaries": 4900864,
+    "stockTonnes": 56384,
+    "capacityTonnes": 84576,
+    "lastMonthConsumption": 25561,
+    "season": "Monsoon Approaching",
+    "rainfall": "25% below normal",
+    "migrationStatus": "Low migration",
+    "coordinates": {
+      "lat": 19.076,
+      "lng": 72.8777
+    },
+    "shopCount": 5824,
+    "lastAuditDate": "2024-02-09"
+  },
+  {
+    "id": "MA-PUN",
+    "name": "Pune",
+    "state": "Maharashtra",
+    "population": 9800000,
+    "beneficiaries": 1583120,
+    "stockTonnes": 3688,
+    "capacityTonnes": 23745,
+    "lastMonthConsumption": 7997,
+    "season": "Monsoon Approaching",
+    "rainfall": "25% below normal",
+    "migrationStatus": "High outward migration",
+    "coordinates": {
+      "lat": 18.5204,
+      "lng": 73.8567
+    },
+    "shopCount": 1456,
+    "lastAuditDate": "2024-02-22"
+  },
+  {
+    "id": "MA-NAG",
+    "name": "Nagpur",
+    "state": "Maharashtra",
+    "population": 4800000,
+    "beneficiaries": 1024434,
+    "stockTonnes": 4848,
+    "capacityTonnes": 15366,
+    "lastMonthConsumption": 5190,
+    "season": "Monsoon Approaching",
+    "rainfall": "Normal",
+    "migrationStatus": "Low migration",
+    "coordinates": {
+      "lat": 21.1458,
+      "lng": 79.0882
+    },
+    "shopCount": 905,
+    "lastAuditDate": "2024-01-01"
+  },
+  {
+    "id": "MA-NAS",
+    "name": "Nashik",
+    "state": "Maharashtra",
+    "population": 6300000,
+    "beneficiaries": 1155140,
+    "stockTonnes": 3429,
+    "capacityTonnes": 17325,
+    "lastMonthConsumption": 5804,
+    "season": "Monsoon Approaching",
+    "rainfall": "Excess rainfall",
+    "migrationStatus": "Moderate outward migration",
+    "coordinates": {
+      "lat": 20.011,
+      "lng": 73.7903
+    },
+    "shopCount": 1189,
+    "lastAuditDate": "2024-01-04"
+  },
+  {
+    "id": "MA-THA",
+    "name": "Thane",
+    "state": "Maharashtra",
+    "population": 8500000,
+    "beneficiaries": 1338957,
+    "stockTonnes": 18924,
+    "capacityTonnes": 28386,
+    "lastMonthConsumption": 6749,
+    "season": "Monsoon Approaching",
+    "rainfall": "25% below normal",
+    "migrationStatus": "Low migration",
+    "coordinates": {
+      "lat": 19.2183,
+      "lng": 72.9781
+    },
+    "shopCount": 1558,
+    "lastAuditDate": "2024-02-02"
+  },
+  {
+    "id": "MA-AUR",
+    "name": "Aurangabad",
+    "state": "Maharashtra",
+    "population": 4000000,
+    "beneficiaries": 723303,
+    "stockTonnes": 9521,
+    "capacityTonnes": 14281,
+    "lastMonthConsumption": 3511,
+    "season": "Monsoon Approaching",
+    "rainfall": "25% below normal",
+    "migrationStatus": "Low migration",
+    "coordinates": {
+      "lat": 19.8762,
+      "lng": 75.3433
+    },
+    "shopCount": 803,
+    "lastAuditDate": "2024-01-12"
+  },
+  {
+    "id": "MA-SOL",
+    "name": "Solapur",
+    "state": "Maharashtra",
+    "population": 4500000,
+    "beneficiaries": 1026052,
+    "stockTonnes": 9908,
+    "capacityTonnes": 15390,
+    "lastMonthConsumption": 5317,
+    "season": "Monsoon Approaching",
+    "rainfall": "10% below normal",
+    "migrationStatus": "Moderate outward migration",
+    "coordinates": {
+      "lat": 17.6599,
+      "lng": 75.9064
+    },
+    "shopCount": 861,
+    "lastAuditDate": "2024-02-14"
+  },
+  {
+    "id": "MA-AMR",
+    "name": "Amravati",
+    "state": "Maharashtra",
+    "population": 3000000,
+    "beneficiaries": 457435,
+    "stockTonnes": 4111,
+    "capacityTonnes": 6861,
+    "lastMonthConsumption": 2233,
+    "season": "Monsoon Approaching",
+    "rainfall": "10% below normal",
+    "migrationStatus": "Stable resident population",
+    "coordinates": {
+      "lat": 20.932,
+      "lng": 77.7523
+    },
+    "shopCount": 410,
+    "lastAuditDate": "2024-01-13"
+  },
+  {
+    "id": "MA-KOL",
+    "name": "Kolhapur",
+    "state": "Maharashtra",
+    "population": 4000000,
+    "beneficiaries": 948866,
+    "stockTonnes": 7592,
+    "capacityTonnes": 14232,
+    "lastMonthConsumption": 4651,
+    "season": "Monsoon Approaching",
+    "rainfall": "25% below normal",
+    "migrationStatus": "Stable resident population",
+    "coordinates": {
+      "lat": 16.705,
+      "lng": 74.2433
+    },
+    "shopCount": 848,
+    "lastAuditDate": "2024-02-08"
+  },
+  {
+    "id": "MA-NAN",
+    "name": "Nanded",
+    "state": "Maharashtra",
+    "population": 3500000,
+    "beneficiaries": 533282,
+    "stockTonnes": 2395,
+    "capacityTonnes": 7998,
+    "lastMonthConsumption": 2626,
+    "season": "Monsoon Approaching",
+    "rainfall": "25% below normal",
+    "migrationStatus": "Low migration",
+    "coordinates": {
+      "lat": 19.1383,
+      "lng": 77.321
+    },
+    "shopCount": 531,
+    "lastAuditDate": "2024-03-01"
+  },
+  {
+    "id": "MA-IND",
+    "name": "Indore",
+    "state": "Madhya Pradesh",
+    "population": 3400000,
+    "beneficiaries": 549216,
+    "stockTonnes": 4177,
+    "capacityTonnes": 8238,
+    "lastMonthConsumption": 2638,
+    "season": "Monsoon Approaching",
+    "rainfall": "Normal",
+    "migrationStatus": "High outward migration",
+    "coordinates": {
+      "lat": 22.7196,
+      "lng": 75.8577
+    },
+    "shopCount": 563,
+    "lastAuditDate": "2024-03-14"
+  },
+  {
+    "id": "MA-BHO",
+    "name": "Bhopal",
+    "state": "Madhya Pradesh",
+    "population": 2500000,
+    "beneficiaries": 526552,
+    "stockTonnes": 4983,
+    "capacityTonnes": 7896,
+    "lastMonthConsumption": 2512,
+    "season": "Monsoon Approaching",
+    "rainfall": "25% below normal",
+    "migrationStatus": "Moderate outward migration",
+    "coordinates": {
+      "lat": 23.2599,
+      "lng": 77.4126
+    },
+    "shopCount": 540,
+    "lastAuditDate": "2024-02-12"
+  },
+  {
+    "id": "MA-JAB",
+    "name": "Jabalpur",
+    "state": "Madhya Pradesh",
+    "population": 2600000,
+    "beneficiaries": 502137,
+    "stockTonnes": 7172,
+    "capacityTonnes": 10758,
+    "lastMonthConsumption": 2565,
+    "season": "Monsoon Approaching",
+    "rainfall": "Normal",
+    "migrationStatus": "High outward migration",
+    "coordinates": {
+      "lat": 23.1815,
+      "lng": 79.9864
+    },
+    "shopCount": 545,
+    "lastAuditDate": "2024-03-22"
+  },
+  {
+    "id": "MA-GWA",
+    "name": "Gwalior",
+    "state": "Madhya Pradesh",
+    "population": 2100000,
+    "beneficiaries": 400762,
+    "stockTonnes": 3469,
+    "capacityTonnes": 6009,
+    "lastMonthConsumption": 1987,
+    "season": "Monsoon Approaching",
+    "rainfall": "10% below normal",
+    "migrationStatus": "Moderate outward migration",
+    "coordinates": {
+      "lat": 26.2183,
+      "lng": 78.1828
+    },
+    "shopCount": 340,
+    "lastAuditDate": "2024-02-20"
+  },
+  {
+    "id": "MA-UJJ",
+    "name": "Ujjain",
+    "state": "Madhya Pradesh",
+    "population": 2000000,
+    "beneficiaries": 413821,
+    "stockTonnes": 5587,
+    "capacityTonnes": 8380,
+    "lastMonthConsumption": 2009,
+    "season": "Monsoon Approaching",
+    "rainfall": "25% below normal",
+    "migrationStatus": "High outward migration",
+    "coordinates": {
+      "lat": 23.1793,
+      "lng": 75.7849
+    },
+    "shopCount": 371,
+    "lastAuditDate": "2024-03-15"
+  },
+  {
+    "id": "MA-SAG",
+    "name": "Sagar",
+    "state": "Madhya Pradesh",
+    "population": 2500000,
+    "beneficiaries": 485446,
+    "stockTonnes": 5145,
+    "capacityTonnes": 7717,
+    "lastMonthConsumption": 2374,
+    "season": "Monsoon Approaching",
+    "rainfall": "Normal",
+    "migrationStatus": "Moderate outward migration",
+    "coordinates": {
+      "lat": 23.8388,
+      "lng": 78.7378
+    },
+    "shopCount": 455,
+    "lastAuditDate": "2024-03-03"
+  },
+  {
+    "id": "MA-REW",
+    "name": "Rewa",
+    "state": "Madhya Pradesh",
+    "population": 3200000,
+    "beneficiaries": 741895,
+    "stockTonnes": 8942,
+    "capacityTonnes": 13413,
+    "lastMonthConsumption": 3578,
+    "season": "Monsoon Approaching",
+    "rainfall": "10% below normal",
+    "migrationStatus": "Moderate outward migration",
+    "coordinates": {
+      "lat": 24.5362,
+      "lng": 81.295
+    },
+    "shopCount": 906,
+    "lastAuditDate": "2024-04-20"
+  },
+  {
+    "id": "MA-SAT",
+    "name": "Satna",
+    "state": "Madhya Pradesh",
+    "population": 2300000,
+    "beneficiaries": 540439,
+    "stockTonnes": 1146,
+    "capacityTonnes": 8106,
+    "lastMonthConsumption": 2700,
+    "season": "Monsoon Approaching",
+    "rainfall": "Excess rainfall",
+    "migrationStatus": "Moderate outward migration",
+    "coordinates": {
+      "lat": 24.5794,
+      "lng": 80.8322
+    },
+    "shopCount": 602,
+    "lastAuditDate": "2024-01-25"
+  },
+  {
+    "id": "MA-KHA",
+    "name": "Khandwa",
+    "state": "Madhya Pradesh",
+    "population": 1400000,
+    "beneficiaries": 330461,
+    "stockTonnes": 4297,
+    "capacityTonnes": 6445,
+    "lastMonthConsumption": 1702,
+    "season": "Monsoon Approaching",
+    "rainfall": "10% below normal",
+    "migrationStatus": "Moderate outward migration",
+    "coordinates": {
+      "lat": 21.8267,
+      "lng": 76.3508
+    },
+    "shopCount": 306,
+    "lastAuditDate": "2024-04-02"
+  },
+  {
+    "id": "MA-UMA",
+    "name": "Umaria",
+    "state": "Madhya Pradesh",
+    "population": 700000,
+    "beneficiaries": 144018,
+    "stockTonnes": 1021,
+    "capacityTonnes": 2160,
+    "lastMonthConsumption": 732,
+    "season": "Monsoon Approaching",
+    "rainfall": "Excess rainfall",
+    "migrationStatus": "Moderate outward migration",
+    "coordinates": {
+      "lat": 23.5245,
+      "lng": 80.8441
+    },
+    "shopCount": 120,
+    "lastAuditDate": "2024-03-25"
+  },
+  {
+    "id": "OD-BHU",
+    "name": "Bhubaneswar",
+    "state": "Odisha",
+    "population": 1000000,
+    "beneficiaries": 239142,
+    "stockTonnes": 2981,
+    "capacityTonnes": 4471,
+    "lastMonthConsumption": 1242,
+    "season": "Monsoon Approaching",
+    "rainfall": "Excess rainfall",
+    "migrationStatus": "Stable resident population",
+    "coordinates": {
+      "lat": 20.2961,
+      "lng": 85.8189
+    },
+    "shopCount": 217,
+    "lastAuditDate": "2024-04-15"
+  },
+  {
+    "id": "OD-CUT",
+    "name": "Cuttack",
+    "state": "Odisha",
+    "population": 2800000,
+    "beneficiaries": 492573,
+    "stockTonnes": 2440,
+    "capacityTonnes": 7386,
+    "lastMonthConsumption": 2406,
+    "season": "Monsoon Approaching",
+    "rainfall": "10% below normal",
+    "migrationStatus": "Stable resident population",
+    "coordinates": {
+      "lat": 20.4625,
+      "lng": 85.8828
+    },
+    "shopCount": 592,
+    "lastAuditDate": "2024-03-08"
+  },
+  {
+    "id": "OD-ROU",
+    "name": "Rourkela",
+    "state": "Odisha",
+    "population": 1200000,
+    "beneficiaries": 212605,
+    "stockTonnes": 1022,
+    "capacityTonnes": 3189,
+    "lastMonthConsumption": 1034,
+    "season": "Monsoon Approaching",
+    "rainfall": "10% below normal",
+    "migrationStatus": "Moderate outward migration",
+    "coordinates": {
+      "lat": 22.2604,
+      "lng": 84.8536
+    },
+    "shopCount": 197,
+    "lastAuditDate": "2024-02-03"
+  },
+  {
+    "id": "OD-BER",
+    "name": "Berhampur",
+    "state": "Odisha",
+    "population": 1500000,
+    "beneficiaries": 287230,
+    "stockTonnes": 1349,
+    "capacityTonnes": 4308,
+    "lastMonthConsumption": 1483,
+    "season": "Monsoon Approaching",
+    "rainfall": "10% below normal",
+    "migrationStatus": "Low migration",
+    "coordinates": {
+      "lat": 19.315,
+      "lng": 84.7941
+    },
+    "shopCount": 300,
+    "lastAuditDate": "2024-01-28"
+  },
+  {
+    "id": "OD-SAM",
+    "name": "Sambalpur",
+    "state": "Odisha",
+    "population": 1100000,
+    "beneficiaries": 261872,
+    "stockTonnes": 2694,
+    "capacityTonnes": 4041,
+    "lastMonthConsumption": 1342,
+    "season": "Monsoon Approaching",
+    "rainfall": "25% below normal",
+    "migrationStatus": "High outward migration",
+    "coordinates": {
+      "lat": 21.4669,
+      "lng": 83.9812
+    },
+    "shopCount": 229,
+    "lastAuditDate": "2024-04-18"
+  },
+  {
+    "id": "OD-BAL",
+    "name": "Balasore",
+    "state": "Odisha",
+    "population": 2400000,
+    "beneficiaries": 539403,
+    "stockTonnes": 6164,
+    "capacityTonnes": 9246,
+    "lastMonthConsumption": 2621,
+    "season": "Monsoon Approaching",
+    "rainfall": "Excess rainfall",
+    "migrationStatus": "Moderate outward migration",
+    "coordinates": {
+      "lat": 21.4934,
+      "lng": 86.9337
+    },
+    "shopCount": 553,
+    "lastAuditDate": "2024-01-13"
+  },
+  {
+    "id": "OD-KAL",
+    "name": "Kalahandi",
+    "state": "Odisha",
+    "population": 1700000,
+    "beneficiaries": 312142,
+    "stockTonnes": 3007,
+    "capacityTonnes": 4680,
+    "lastMonthConsumption": 1625,
+    "season": "Monsoon Approaching",
+    "rainfall": "Excess rainfall",
+    "migrationStatus": "Moderate outward migration",
+    "coordinates": {
+      "lat": 19.9165,
+      "lng": 82.9165
+    },
+    "shopCount": 261,
+    "lastAuditDate": "2024-01-13"
+  },
+  {
+    "id": "OD-MAY",
+    "name": "Mayurbhanj",
+    "state": "Odisha",
+    "population": 2600000,
+    "beneficiaries": 543892,
+    "stockTonnes": 3673,
+    "capacityTonnes": 8157,
+    "lastMonthConsumption": 2818,
+    "season": "Monsoon Approaching",
+    "rainfall": "10% below normal",
+    "migrationStatus": "Stable resident population",
+    "coordinates": {
+      "lat": 21.9333,
+      "lng": 86.7333
+    },
+    "shopCount": 623,
+    "lastAuditDate": "2024-03-13"
+  },
+  {
+    "id": "OD-KOR",
+    "name": "Koraput",
+    "state": "Odisha",
+    "population": 1400000,
+    "beneficiaries": 255829,
+    "stockTonnes": 2311,
+    "capacityTonnes": 3837,
+    "lastMonthConsumption": 1311,
+    "season": "Monsoon Approaching",
+    "rainfall": "25% below normal",
+    "migrationStatus": "Stable resident population",
+    "coordinates": {
+      "lat": 18.8135,
+      "lng": 82.7118
+    },
+    "shopCount": 225,
+    "lastAuditDate": "2024-03-27"
+  },
+  {
+    "id": "OD-GAN",
+    "name": "Ganjam",
+    "state": "Odisha",
+    "population": 3600000,
+    "beneficiaries": 569486,
+    "stockTonnes": 1314,
+    "capacityTonnes": 8541,
+    "lastMonthConsumption": 2889,
+    "season": "Monsoon Approaching",
+    "rainfall": "10% below normal",
+    "migrationStatus": "High outward migration",
+    "coordinates": {
+      "lat": 19.38,
+      "lng": 85.05
+    },
+    "shopCount": 511,
+    "lastAuditDate": "2024-01-25"
+  }
+]

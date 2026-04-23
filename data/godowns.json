@@ -1,0 +1,146 @@
+[
+  {
+    "id": "FCI-JAI18",
+    "name": "Jaipur Central FCI",
+    "state": "Rajasthan",
+    "coordinates": {
+      "lat": 26.9124,
+      "lng": 75.7873
+    },
+    "capacity": 120000,
+    "currentStock": 85000,
+    "lastRefillDate": "2024-04-15"
+  },
+  {
+    "id": "FCI-JOD28",
+    "name": "Jodhpur Main Depot",
+    "state": "Rajasthan",
+    "coordinates": {
+      "lat": 26.2389,
+      "lng": 73.0243
+    },
+    "capacity": 90000,
+    "currentStock": 42000,
+    "lastRefillDate": "2024-04-12"
+  },
+  {
+    "id": "FCI-LUC66",
+    "name": "Lucknow Zonal FCI",
+    "state": "Uttar Pradesh",
+    "coordinates": {
+      "lat": 26.8467,
+      "lng": 80.9462
+    },
+    "capacity": 250000,
+    "currentStock": 180000,
+    "lastRefillDate": "2024-04-14"
+  },
+  {
+    "id": "FCI-AGR39",
+    "name": "Agra Transit Storage",
+    "state": "Uttar Pradesh",
+    "coordinates": {
+      "lat": 27.1767,
+      "lng": 78.0081
+    },
+    "capacity": 150000,
+    "currentStock": 110000,
+    "lastRefillDate": "2024-04-12"
+  },
+  {
+    "id": "FCI-PAT16",
+    "name": "Patna FCI Godown",
+    "state": "Bihar",
+    "coordinates": {
+      "lat": 25.5941,
+      "lng": 85.1376
+    },
+    "capacity": 200000,
+    "currentStock": 160000,
+    "lastRefillDate": "2024-04-12"
+  },
+  {
+    "id": "FCI-MUZ69",
+    "name": "Muzaffarpur Depot",
+    "state": "Bihar",
+    "coordinates": {
+      "lat": 26.1209,
+      "lng": 85.3647
+    },
+    "capacity": 100000,
+    "currentStock": 45000,
+    "lastRefillDate": "2024-04-13"
+  },
+  {
+    "id": "FCI-BHI31",
+    "name": "Bhiwandi Storage (Mumbai)",
+    "state": "Maharashtra",
+    "coordinates": {
+      "lat": 19.2996,
+      "lng": 73.0645
+    },
+    "capacity": 350000,
+    "currentStock": 290000,
+    "lastRefillDate": "2024-04-12"
+  },
+  {
+    "id": "FCI-NAG10",
+    "name": "Nagpur Central Hub",
+    "state": "Maharashtra",
+    "coordinates": {
+      "lat": 21.1458,
+      "lng": 79.0882
+    },
+    "capacity": 180000,
+    "currentStock": 95000,
+    "lastRefillDate": "2024-04-22"
+  },
+  {
+    "id": "FCI-BHO88",
+    "name": "Bhopal Regional Hub",
+    "state": "Madhya Pradesh",
+    "coordinates": {
+      "lat": 23.2599,
+      "lng": 77.4126
+    },
+    "capacity": 160000,
+    "currentStock": 120000,
+    "lastRefillDate": "2024-04-18"
+  },
+  {
+    "id": "FCI-IND83",
+    "name": "Indore Grain Silos",
+    "state": "Madhya Pradesh",
+    "coordinates": {
+      "lat": 22.7196,
+      "lng": 75.8577
+    },
+    "capacity": 110000,
+    "currentStock": 60000,
+    "lastRefillDate": "2024-04-17"
+  },
+  {
+    "id": "FCI-BHU33",
+    "name": "Bhubaneswar FC",
+    "state": "Odisha",
+    "coordinates": {
+      "lat": 20.2961,
+      "lng": 85.8189
+    },
+    "capacity": 130000,
+    "currentStock": 80000,
+    "lastRefillDate": "2024-04-22"
+  },
+  {
+    "id": "FCI-SAM55",
+    "name": "Sambalpur Depot",
+    "state": "Odisha",
+    "coordinates": {
+      "lat": 21.4669,
+      "lng": 83.9812
+    },
+    "capacity": 95000,
+    "currentStock": 32000,
+    "lastRefillDate": "2024-04-12"
+  }
+]

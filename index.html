@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RationAI — National PDS Intelligence System</title>
+  <meta name="description" content="RationAI is India's AI-powered Public Distribution System dashboard. Monitor district grain stock levels, predict demand, detect fraud, and generate official reports in real time." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="app">
+
+  <!-- ══════════════════════
+       HEADER / NAV
+  ══════════════════════ -->
+  <header class="header">
+
+    <!-- Logo -->
+    <a class="logo" href="#">
+      <div class="logo-icon">🌾</div>
+      <div class="logo-text">RationAI</div>
+      <span class="logo-badge">National PDS Intelligence System</span>
+    </a>
+
+    <!-- Navigation Tabs -->
+    <nav class="nav-tabs" role="navigation" aria-label="Main navigation">
+      <button class="nav-tab active" data-tab="dashboard" id="nav-dashboard">
+        🗺️ Dashboard
+      </button>
+      <button class="nav-tab" data-tab="forecast" id="nav-forecast">
+        📊 Demand Forecast
+      </button>
+      <button class="nav-tab" data-tab="fraud" id="nav-fraud">
+        🚨 Fraud Detector
+      </button>
+      <button class="nav-tab" data-tab="chat" id="nav-chat">
+        💬 AI Chatbot
+      </button>
+      <button class="nav-tab" data-tab="reports" id="nav-reports">
+        📄 Reports
+      </button>
+    </nav>
+
+    <!-- Header Stats -->
+    <div class="header-right">
+      <div class="stat-pill">
+        <div class="dot dot-red"></div>
+        <span id="header-critical">6 Critical</span>
+      </div>
+      <div class="stat-pill">
+        <div class="dot dot-green"></div>
+        <span id="header-ok">5 Adequate</span>
+      </div>
+      <div class="stat-pill" style="color:var(--text-secondary)">
+        🇮🇳 15 Districts
+      </div>
+    </div>
+
+  </header>
+
+  <!-- ══════════════════════
+       MAIN CONTENT
+  ══════════════════════ -->
+  <main class="main-content">
+
+    <!-- ─── TAB 1: DASHBOARD ─── -->
+    <section id="tab-dashboard" class="tab-panel active" role="tabpanel">
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <div class="sidebar-title">Live District Status</div>
+          <div class="summary-grid">
+            <div class="stat-mini red-stat">
+              <div class="num" id="count-red">6</div>
+              <div class="label">Critical</div>
+            </div>
+            <div class="stat-mini yellow-stat">
+              <div class="num" id="count-yellow">4</div>
+              <div class="label">Warning</div>
+            </div>
+            <div class="stat-mini green-stat">
+              <div class="num" id="count-green">5</div>
+              <div class="label">Adequate</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stock Tracker (Godowns) -->
+        <div style="padding:10px 10px 0;border-bottom:1px solid var(--border)">
+          <div class="sidebar-title" style="padding:6px 4px 8px">📦 FCI Godown Stock</div>
+          <div id="godown-list">
+            <!-- Dynamically rendered by JS from godowns.json -->
+          </div>
+        </div>
+
+        <!-- District List -->
+        <div style="padding:16px 10px 8px; display:flex; justify-content:space-between; align-items:center;">
+          <div class="sidebar-title">📍 District Grain Stock</div>
+          <div style="font-size:10px;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.5px;">Days Left</div>
+        </div>
+        <div id="district-list" class="district-list">
+          <!-- Rendered by JS -->
+        </div>
+      </aside>
+
+      <!-- MAP AREA -->
+      <div class="map-container">
+        <div id="google-map">
+          <div class="map-placeholder">
+            <div class="icon">🗺️</div>
+            <div>
+              <strong style="color:var(--yellow);font-size:15px">Loading District Map…</strong>
+              <p style="margin-top:8px;color:var(--text-secondary)">Connecting to mapping service</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Map Legend -->
+        <div class="map-legend">
+          <h4>District Stock Status</h4>
+          <div class="legend-item">
+            <div class="legend-dot" style="background:var(--red);box-shadow:0 0 6px var(--red)"></div>
+            <span>Critical — &lt; 3 weeks</span>
+          </div>
+          <div class="legend-item">
+            <div class="legend-dot" style="background:var(--yellow);box-shadow:0 0 6px var(--yellow)"></div>
+            <span>Warning — 3–5 weeks</span>
+          </div>
+          <div class="legend-item">
+            <div class="legend-dot" style="background:var(--green);box-shadow:0 0 6px var(--green)"></div>
+            <span>Adequate — 5+ weeks</span>
+          </div>
+          <div class="divider"></div>
+          <div class="legend-item">
+            <span>📦</span>
+            <span>FCI Godown</span>
+          </div>
+          <div style="font-size:10px;color:var(--text-muted);margin-top:6px">Number = days of stock</div>
+        </div>
+
+        <!-- District Info Card (shown on click) -->
+        <div id="district-info-card" class="district-info-card">
+          <!-- Filled by selectDistrict() -->
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ─── TAB 2: DEMAND FORECAST ─── -->
+    <section id="tab-forecast" class="tab-panel" role="tabpanel">
+      <div class="page-layout">
+
+        <!-- Left Panel — Controls -->
+        <div class="page-panel" style="background:var(--bg-surface)">
+          <h1 class="page-title">📊 Demand Forecast</h1>
+          <p class="page-subtitle">
+            Select a district to generate an AI-powered grain demand prediction for next month. The system accounts for seasonal patterns, migration trends, rainfall, and historical consumption.
+          </p>
+
+          <div class="form-group">
+            <label class="form-label" for="forecast-district-select">Select District</label>
+            <select class="form-select" id="forecast-district-select">
+              <option value="">— Choose a district —</option>
+            </select>
+          </div>
+
+          <!-- Preview of selected district -->
+          <div id="forecast-preview"></div>
+
+          <button class="btn btn-primary" id="btn-run-forecast" style="margin-top:4px">
+            📊 Generate Forecast
+          </button>
+
+          <div class="divider"></div>
+
+          <div class="card">
+            <div class="card-title">Forecast Methodology</div>
+            <div style="font-size:12px;color:var(--text-secondary);line-height:1.8">
+              1. District demographic and stock data is analyzed<br>
+              2. Seasonal patterns, rainfall, and migration trends are applied<br>
+              3. A precise demand prediction with confidence score is returned<br>
+              4. Officers can plan grain allocation 4–6 weeks in advance
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Panel — AI Result -->
+        <div class="page-result">
+          <div id="forecast-result">
+            <div class="result-placeholder">
+              <div class="placeholder-icon">📊</div>
+              <p>Select a district and click <strong>Run AI Forecast</strong> to see the predicted grain demand for next month.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ─── TAB 3: FRAUD DETECTOR ─── -->
+    <section id="tab-fraud" class="tab-panel" role="tabpanel">
+      <div class="page-layout">
+
+        <!-- Left Panel — Form -->
+        <div class="page-panel" style="background:var(--bg-surface)">
+          <h1 class="page-title">🚨 Fraud Detector</h1>
+          <p class="page-subtitle">
+            Enter a ration shop's distribution data. AI will detect if the amounts are suspicious and flag possible ghost beneficiaries or double-billing.
+          </p>
+
+          <!-- Quick Load Examples -->
+          <div class="card">
+            <div class="card-title">⚡ Load a Suspicious Example</div>
+            <div id="fraud-examples-list"></div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="fraud-shop-id">Shop ID</label>
+            <input class="form-input" type="text" id="fraud-shop-id" placeholder="e.g. RS-2341" />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="fraud-location">Location</label>
+            <input class="form-input" type="text" id="fraud-location" placeholder="e.g. Civil Lines, Jaipur" />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="fraud-beneficiaries">Registered Families</label>
+              <input class="form-input" type="number" id="fraud-beneficiaries" placeholder="e.g. 450" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="fraud-family-size">Avg Family Size</label>
+              <input class="form-input" type="number" id="fraud-family-size" placeholder="e.g. 4" value="4" step="0.1" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="fraud-entitlement">Entitlement (kg/person)</label>
+              <input class="form-input" type="number" id="fraud-entitlement" placeholder="e.g. 5" value="5" step="0.5" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="fraud-expected">Expected Total (kg)</label>
+              <input class="form-input" type="number" id="fraud-expected" placeholder="Auto-calculated" readonly style="color:var(--text-muted)" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="fraud-actual-kg">Actual Distributed (kg)</label>
+              <input class="form-input" type="number" id="fraud-actual-kg" placeholder="e.g. 18000" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="fraud-last-audit">Last Audit Date</label>
+              <input class="form-input" type="text" id="fraud-last-audit" placeholder="e.g. Jan 2024" />
+            </div>
+          </div>
+
+          <button class="btn btn-danger" id="btn-run-fraud">
+            🔍 Analyze for Fraud
+          </button>
+        </div>
+
+        <!-- Right Panel — Result -->
+        <div class="page-result">
+          <div id="fraud-result">
+            <div class="result-placeholder">
+              <div class="placeholder-icon">🔍</div>
+              <p>Enter a ration shop's data or load one of the example cases to run AI fraud analysis.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ─── TAB 4: CHATBOT ─── -->
+    <section id="tab-chat" class="tab-panel" role="tabpanel">
+      <div class="chat-layout">
+
+        <!-- Chat Header -->
+        <div class="chat-header">
+          <div class="chat-avatar">🤖</div>
+          <div class="chat-info">
+            <h3>RationAI Assistant</h3>
+            <div class="chat-status">
+              <div class="dot dot-green" style="width:6px;height:6px"></div>
+              Online — Ready to assist
+            </div>
+          </div>
+          <div style="margin-left:auto;font-size:12px;color:var(--text-muted)">
+            Ask anything about India's PDS system
+          </div>
+        </div>
+
+        <!-- Messages -->
+        <div class="chat-messages" id="chat-messages">
+          <!-- Welcome message added by JS -->
+        </div>
+
+        <!-- Quick Suggestions -->
+        <div class="quick-suggestions" id="quick-suggestions">
+          <!-- Rendered by JS -->
+        </div>
+
+        <!-- Input Area -->
+        <div class="chat-input-area">
+          <textarea
+            id="chat-input"
+            placeholder="Ask about district shortages, fraud patterns, allocation strategies…"
+            rows="1"
+          ></textarea>
+          <button class="btn-send" id="btn-send-chat" title="Send message">➤</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ─── TAB 5: REPORTS ─── -->
+    <section id="tab-reports" class="tab-panel" role="tabpanel">
+      <div class="page-layout">
+
+        <!-- Left Panel — Controls -->
+        <div class="page-panel" style="background:var(--bg-surface)">
+          <h1 class="page-title">📄 Monthly Report</h1>
+          <p class="page-subtitle">
+            Generate a formal government-style PDS report for any state. AI analyzes all districts and writes an official summary with recommendations.
+          </p>
+
+          <div class="form-group">
+            <label class="form-label" for="report-state-select">Select State</label>
+            <select class="form-select" id="report-state-select">
+              <option value="">— Choose a state —</option>
+            </select>
+          </div>
+
+          <button class="btn btn-primary" id="btn-generate-report">
+            📄 Generate AI Report
+          </button>
+
+          <div class="divider"></div>
+
+          <!-- What's included -->
+          <div class="card">
+            <div class="card-title">Report Includes</div>
+            <ul style="list-style:none;font-size:12px;color:var(--text-secondary);line-height:2">
+              <li>✅ Executive Summary</li>
+              <li>✅ Critical District Analysis</li>
+              <li>✅ District-wise Status Table</li>
+              <li>✅ Resource Allocation Recommendations</li>
+              <li>✅ Fraud Risk Assessment</li>
+              <li>✅ Next Month Outlook</li>
+            </ul>
+          </div>
+
+          <div class="card" style="border-color:rgba(139,92,246,0.3)">
+            <div class="card-title" style="color:var(--purple)">SDG Alignment</div>
+            <div style="font-size:12px;color:var(--text-secondary);line-height:1.9">
+              🎯 SDG 1 — No Poverty<br>
+              🌾 SDG 2 — Zero Hunger<br>
+              ⚖️ SDG 10 — Reduced Inequalities<br>
+              🏛 SDG 16 — Strong Institutions
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Panel — Report Output -->
+        <div class="page-result">
+          <div id="report-output-area">
+            <div class="result-placeholder">
+              <div class="placeholder-icon">📄</div>
+              <p>Select a state and click <strong>Generate AI Report</strong> to create an official PDS monthly report.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- Modules -->
+<script src="env.js"></script>
+<script src="modules/gemini.js?v=4"></script>
+<script src="app.js?v=5"></script>
+
+</body>
+</html>
